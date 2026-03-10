@@ -1,0 +1,6 @@
+@BandASystems.Api_HostAddress = http://localhost:5008
+
+GET {{BandASystems.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

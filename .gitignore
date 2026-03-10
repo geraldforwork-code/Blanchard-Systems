@@ -1,0 +1,43 @@
+# ── Build outputs ──────────────────────────────────────────────────────────────
+bin/
+obj/
+dist/
+build/
+
+# ── Dependencies ────────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Environment / secrets ───────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+
+# ── EF inbox / scan folders (local file system watchers) ────────────────────────
+backend/BandASystems.Api/inbox-files/
+backend/BandASystems.Api/scan-inbox/
+
+# ── VS Code ─────────────────────────────────────────────────────────────────────
+.vscode/
+
+# ── OS ──────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ────────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Rider / JetBrains ───────────────────────────────────────────────────────────
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# ── NuGet ───────────────────────────────────────────────────────────────────────
+*.nupkg
+.nuget/
+
+# ── Test results ────────────────────────────────────────────────────────────────
+TestResults/
+coverage/
